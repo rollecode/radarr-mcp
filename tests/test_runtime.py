@@ -100,4 +100,4 @@ def test_every_tool_registers():
     from radarr_mcp import tools  # noqa: F401 -- registers the tools
 
     registered = asyncio.run(runtime.mcp.list_tools())
-    assert len(registered) == 237
+    assert len(registered) == 238
