@@ -21,6 +21,9 @@ Run Radarr from Claude.ai and Claude Code. All 237 operations of the v3 API are 
 
 <hr>
 
+> [!WARNING]
+> Using this server with a paid AI service costs money. Tool definitions and results are billed as input tokens, and an agent can call tools repeatedly on its own. You are responsible for every charge, so set spending limits with your provider. The author accepts no liability for any costs. See [DISCLAIMER.md](DISCLAIMER.md).
+
 ## Why not the other options
 
 Measured against `Radarr.Api.V3/openapi.json`, which has 164 paths and 237 non-HEAD operations:
